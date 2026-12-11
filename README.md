@@ -20,6 +20,8 @@ Full-stack study planning application that converts assignments, deadlines and d
 
 ### IndexLab — Intelligent Document Search
 
+**[Live Demo](https://indexlab-document-search.sudhakar-yer-5227.chatgpt.site/) · [Source Code](https://github.com/hansikayeruva/document-search-engine)**
+
 Full-stack information retrieval application with an inverted index, boolean and exact-phrase search, BM25 relevance ranking, result explanations, and an independently runnable Java reference engine. Includes 23 TypeScript tests, 11 Java self-tests, and a reproducible 5,000-document synthetic benchmark.
 
 **Technologies:** Java, TypeScript, React, REST API, Data Structures, Information Retrieval
