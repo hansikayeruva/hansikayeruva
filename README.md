@@ -18,15 +18,13 @@ Full-stack study planning application that converts assignments, deadlines and d
 
 **Technologies:** React, TypeScript, Next.js, Python, REST API, Scheduling Algorithms
 
-### Document Search Engine
-Java-based search engine designed to efficiently
-retrieve relevant local documents.
+### IndexLab — Intelligent Document Search
 
-- Inverted indexing
-- HashMap-based document retrieval
-- Object-oriented programming and file processing
+Full-stack information retrieval application with an inverted index, boolean and exact-phrase search, BM25 relevance ranking, result explanations, and an independently runnable Java reference engine. Includes 23 TypeScript tests, 11 Java self-tests, and a reproducible 5,000-document synthetic benchmark.
 
-**Technologies:** Java, Data Structures, Git
+**Technologies:** Java, TypeScript, React, REST API, Data Structures, Information Retrieval
+
+## Additional Project Experience
 
 ### Disaster Response AI Tool
 Developed during the Google Solution Challenge
