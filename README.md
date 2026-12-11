@@ -10,15 +10,13 @@ Seeking Software Engineering Internships | Summer 2027
 
 ## Featured Projects
 
-### AI Academic Workflow Agent
-Python application that transforms assignments,
-deadlines, and availability into prioritized study plans.
+### StudyFlow — Academic Workflow Agent
 
-- Dynamic task prioritization
-- Daily and weekly scheduling logic
-- Persistent JSON data storage
+**[Live Demo](https://studyflow-academic-agent.sudhakar-yer-5227.chatgpt.site/) · [Source Code](https://github.com/hansikayeruva/ai-academic-workflow-agent)**
 
-**Technologies:** Python, JSON, Algorithms
+Full-stack study planning application that converts assignments, deadlines and daily availability into an explainable weekly schedule. Includes a server-side API, dynamic deadline-risk detection, browser-local persistence and 16 verified scheduling tests.
+
+**Technologies:** React, TypeScript, Next.js, Python, REST API, Scheduling Algorithms
 
 ### Document Search Engine
 Java-based search engine designed to efficiently
