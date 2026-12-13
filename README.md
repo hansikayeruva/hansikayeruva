@@ -7,12 +7,16 @@ artificial intelligence, and creative problem-solving.
 
 Seeking Software Engineering Internships | Summer 2027
 
+**[Portfolio & Interactive Demos](https://hansikayeruva.github.io/)**
+
 
 ## Featured Projects
 
+The public demos run entirely in the browser on GitHub Pages. The repositories contain the original full-stack implementations and AI-assisted portfolio expansions.
+
 ### StudyFlow — Academic Workflow Agent
 
-**[Live Demo](https://hansika-studyflow.sudhakar-yer-5227.chatgpt.site/) · [Source Code](https://github.com/hansikayeruva/ai-academic-workflow-agent)**
+**[Live Demo](https://hansikayeruva.github.io/studyflow/) · [Source Code](https://github.com/hansikayeruva/ai-academic-workflow-agent)**
 
 Full-stack study planning application that converts assignments, deadlines and daily availability into an explainable weekly schedule. Includes a server-side API, dynamic deadline-risk detection, browser-local persistence and 16 verified scheduling tests.
 
@@ -20,7 +24,7 @@ Full-stack study planning application that converts assignments, deadlines and d
 
 ### IndexLab — Intelligent Document Search
 
-**[Live Demo](https://hansika-indexlab.sudhakar-yer-5227.chatgpt.site/) · [Source Code](https://github.com/hansikayeruva/document-search-engine)**
+**[Live Demo](https://hansikayeruva.github.io/indexlab/) · [Source Code](https://github.com/hansikayeruva/document-search-engine)**
 
 Full-stack information retrieval application with an inverted index, boolean and exact-phrase search, BM25 relevance ranking, result explanations, and an independently runnable Java reference engine. Includes 23 TypeScript tests, 11 Java self-tests, and a reproducible 5,000-document synthetic benchmark.
 
